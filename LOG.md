@@ -12,6 +12,13 @@ Copy this for a new entry:
     Next: anything left open.
 
 
+## 24 December 2026: shorter “How it works”
+
+What: the room, the README and `AGENTS.md` now say what the code does and that it runs in your browser (`src/room/Room.tsx`, `README.md`, `AGENTS.md`).
+Why: the owner asked for the site not to discuss how its code was made.
+Checked: `npm test` and `npm run build`.
+Next: nothing planned.
+
 ## 24 December 2026: two corrections
 
 What: the start screen now says exactly what is kept: your recording is never saved or sent, though you can save the finished piece. The README no longer says “seven players” (`Room.tsx`, `README.md`).

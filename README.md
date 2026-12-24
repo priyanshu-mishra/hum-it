@@ -15,7 +15,7 @@ Hum a few bars and an orchestra works out the rest. It writes down the notes it 
 
 ## How it works
 
-Pitch detection (the YIN method) turns the recording into notes, inside the browser. Then ordinary code does the composing: it finds the key, searches for chords with real cadences, keeps every instrument in its range, and varies and builds the tune. Claude Opus 5.6 wrote that code; no AI model runs while you use it. The players are recordings, seated in a synthesised hall.
+Pitch detection (the YIN method) turns the recording into notes, inside the browser. Then ordinary code does the composing: it finds the key, searches for chords with real cadences, keeps every instrument in its range, and varies and builds the tune. All of it runs in your browser. The players are recordings, seated in a synthesised hall.
 
 ## Run it
 
