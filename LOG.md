@@ -12,6 +12,13 @@ Copy this for a new entry:
     Next: anything left open.
 
 
+## 24 December 2026: two corrections
+
+What: the start screen now says exactly what is kept: your recording is never saved or sent, though you can save the finished piece. The README no longer says “seven players” (`Room.tsx`, `README.md`).
+Why: both were wrong.
+Checked: `npm test` and `npm run build`.
+Next: nothing planned.
+
 ## 24 December 2026: first version
 
 What: moved out of the portfolio into its own repository, with a live site at https://priyanshu-mishra.github.io/hum-it/ and a workflow that runs the checks before every publish.

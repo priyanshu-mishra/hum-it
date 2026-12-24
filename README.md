@@ -1,6 +1,6 @@
 # Hum it
 
-Hum a few bars and an orchestra works out the rest. It writes down the notes it heard, lets you correct them, then arranges them for seven players in one of five styles.
+Hum a few bars and an orchestra works out the rest. It writes down the notes it heard, lets you correct them, then arranges them for an orchestra in one of five styles.
 
 **[Open it in your browser](https://priyanshu-mishra.github.io/hum-it/)**
 
